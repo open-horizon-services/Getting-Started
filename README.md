@@ -1,5 +1,7 @@
 ## Welcome to the Open Horizon Services project!
 
+![Contributors](https://img.shields.io/github/contributors/open-horizon-services/Getting-Started.svg) ![Issues](https://img.shields.io/github/issues/open-horizon-services/Getting-Started.svg) ![Forks](https://img.shields.io/github/forks/open-horizon-services/Getting-Started.svg) ![Stars](https://img.shields.io/github/stars/open-horizon-services/Getting-Started.svg)
+
 This project was created to house edge micro-services that can be easily built, tested, and published to any open horizon management hub.
 
 ## Learn more about Open Horizon 
