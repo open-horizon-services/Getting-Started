@@ -1,0 +1,18 @@
+# Docker artifacts
+*.dockerignore
+*.tar
+*.tgz
+
+# Build artifacts
+Dockerfile.synced
+syft-output
+grype-output
+
+# Local configuration
+.env
+
+# Binary files
+*.pem
+
+# OS specific
+.DS_Store
