@@ -1,0 +1,28 @@
+{
+  "label": "Achatina",
+  "description": "Achatina - An example for a group of services",
+  "serviceUrl": "Achatina",
+  "serviceOrgid": "$HZN_ORG_ID",
+  "serviceArch": "$ARCH",
+  "serviceVersions": [
+    {
+      "version": "$SERVICE_VERSION",
+      "priority": {
+        "priority_value": 1,
+        "retries": 1,
+        "retry_durations": 3600,
+        "verified_durations": 52
+      },
+      "deployment_overrides": "",
+      "deployment_overrides_signature": "",
+      "priority_overrides": "",
+      "priority_overrides_signature": ""
+    }
+  ],
+  "deployment": "",
+  "deployment_signature": "",
+  "nodeHealth": {
+    "missing_heartbeat_interval": 600,
+    "check_agreement_status": 120
+  }
+}
